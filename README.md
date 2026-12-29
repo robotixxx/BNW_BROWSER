@@ -35,7 +35,7 @@ profile. They do not include your system Firefox profile or browsing data.
 
 1. Download and extract the Windows x64 ZIP.
 2. Open the extracted `BNW_BROWSER` folder.
-3. Run `start-bnw-browser.bat`.
+3. Run `start-bnw-browser.bat`. The Windows launcher sources and restart instructions are in [`windows/`](windows/).
 
 The launcher starts the BNW client and browser together. Close BNW Browser to
 stop its local BNW proxy. Use the circuit button in the toolbar to restart the
@@ -48,4 +48,4 @@ project, see [robotixxx/blind-network](https://github.com/robotixxx/blind-networ
 ## SHA-256
 
 - Linux: `009d3d5d53f94c97e3abbabc0eaa229928892c96cafa1f7de9feb40768dc6ac5`
-- Windows: `f1f8f74e442298dab9a332b0eabf90977ceff40a03beb13da5e6d06e01665a45`
+- Windows: `73bbb4f93d5f700fb05f27053829c13630008cc6db793f91614c03857cd2e7de`
