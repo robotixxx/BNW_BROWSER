@@ -1,19 +1,22 @@
 # BNW Browser
 
-**BNW Browser is a privacy-focused Firefox ESR desktop browser for the Blind Network (BNW), with built-in BNW SOCKS5 routing and Linux and Windows x64 downloads.** Version 1.0.0 combines Firefox ESR 153.8.0 with a local BNW client that builds a three-hop relay circuit for `.bnw` sites.
+**BNW Browser 1.0.1 is ready to use** on Linux and Windows x64. It combines a
+Firefox ESR browser with the BNW 0.0.3 client, which routes `.bnw` site traffic
+through a three-hop BNW circuit.
 
-[Download BNW Browser 1.0.0](https://github.com/robotixxx/BNW_BROWSER/releases/tag/v1.0.0)
+[Download BNW Browser 1.0.1](https://github.com/robotixxx/BNW_BROWSER/releases/tag/v1.0.1)
 
 ## Downloads
 
-- [Linux x86_64 ZIP](https://github.com/robotixxx/BNW_BROWSER/releases/download/v1.0.0/BNW-Browser-1.0.0.zip)
-- [Windows x64 ZIP](https://github.com/robotixxx/BNW_BROWSER/releases/download/v1.0.0/BNW-Browser-Windows-1.0.0.zip)
+- [Linux x86_64 ZIP](https://github.com/robotixxx/BNW_BROWSER/releases/download/v1.0.1/BNW-Browser-1.0.1.zip)
+- [Windows x64 ZIP](https://github.com/robotixxx/BNW_BROWSER/releases/download/v1.0.1/BNW-Browser-Windows-1.0.1.zip)
 
-Both packages include the BNW network client and browser. They start with a fresh local profile; your existing Firefox profile, bookmarks, and personal data are not bundled.
+Both packages include the browser and BNW client and start with a fresh local
+profile. They do not include your system Firefox profile or browsing data.
 
 ## Features
 
-- Firefox ESR browser engine with a BNW black-and-white home page
+- Firefox ESR with a BNW black-and-white home page
 - Bundled BNW SOCKS5 client listening on `127.0.0.1:5165`
 - Three-hop BNW relay circuit with a toolbar control to request a new circuit
 - Private browsing, strict tracking protection, fingerprinting protection, and NoScript
@@ -34,15 +37,15 @@ Both packages include the BNW network client and browser. They start with a fres
 2. Open the extracted `BNW_BROWSER` folder.
 3. Run `start-bnw-browser.bat`.
 
-The launcher starts the BNW client and browser together. Close BNW Browser to stop its local BNW proxy. Use the circuit button in the toolbar to restart the BNW circuit and reload the current tab.
+The launcher starts the BNW client and browser together. Close BNW Browser to
+stop its local BNW proxy. Use the circuit button in the toolbar to restart the
+BNW circuit and reload the current tab.
 
-## Privacy and network notes
-
-BNW is its own network and is not Tor. The three-hop circuit and browser privacy settings do not guarantee anonymity, and the project has not had an independent security audit. Reachability of a `.bnw` site depends on the BNW relays and that site's service being online.
+BNW Browser is ready to use for `.bnw` sites. Site availability depends on its
+BNW service and the relays being online. For the network client and relay
+project, see [robotixxx/blind-network](https://github.com/robotixxx/blind-network).
 
 ## SHA-256
 
-- Linux: `04ecbc0c72ab76508a96f36141e519a4747cffbd38c4ce1bfff15e48e17658f1`
-- Windows: `c6fe820b1e977b1fbffdf2f48c81336b9d0bbb53c9339ccc3974fb4b61ed8947`
-
-For the BNW network client and relay project, see [robotixxx/blind-network](https://github.com/robotixxx/blind-network).
+- Linux: `009d3d5d53f94c97e3abbabc0eaa229928892c96cafa1f7de9feb40768dc6ac5`
+- Windows: `f1f8f74e442298dab9a332b0eabf90977ceff40a03beb13da5e6d06e01665a45`
